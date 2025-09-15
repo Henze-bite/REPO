@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angkormart</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- top menu -->
+      <div class="box-top">
+        <div class="logo">
+          <a href="index.html"><img src="angkorlogo.png" /></a>
+          <select name="select" id="category-select">
+            <option value="">ជ្រេីសរេីសប្រភេទទំនិញ</option>
+            <option value="electronic.html">គ្រឿងអេឡិចត្រូនិច</option>
+            <option value="household.html">សម្ភារះផ្ទះបាយ</option>
+            <option value="fashion.html">សម្លៀកបំពាក់</option>
+            <option value="sport.html">សម្ភារះកីឡា</option>
+          </select>
+
+          <!-- search bar -->
+          <input type="text" placeholder="ស្វែងរកទំនិញនៅទីនេះ" />
+          <!-- language swicher -->
+          <select name="language" id="language-select">
+            <!-- <option value="">ជ្រើសរើសភាសា</option> -->
+            <option value="test.html">ភាសាខ្មែរ</option>
+            <option value="indexEn.html">ភាសាអង់គ្លេស</option>
+          </select>
+          <div class="user-links">
+            <a href="login.html">ចូលគណនី</a>
+            <a href="signup.html">បង្កេីតគណនី</a>
+          </div>
+        </div>
+        <div class="menu">
+          <a href="index.html">ទំព័រដេីម</a>
+          <a href="electronic.html">គ្រឿងអេឡិចត្រូនិច</a>
+          <a href="household.html">សម្ភារះផ្ទះបាយ និង គ្រឿងតុបតែង</a>
+          <a href="fashion.html">សម្លៀកបំពាក់</a>
+          <a href="sport.html">សម្ភារះកីឡា</a>
+          <a href="contact.html">ទំនាក់ទំនង</a>
+        </div>
+      </div>
+
+      <!-- cover -->
+      <div class="cover">
+        <div class="slider-wrapper">
+          <div class="slider" id="slider">
+            <a href="electronic.html">
+              <img src="/img/electronicCover1.jpg" alt="Image 1" />
+            </a>
+            <a href="household.html">
+              <img src="img/householdCover1.jpg" alt="Image 2" />
+            </a>
+            <a href="fashion.html">
+              <img src="img/fashionCover.jpg" alt="Image 3" />
+            </a>
+            <a href="sport.html">
+              <img src="img/sportCover.jpg" alt="Image 3" />
+            </a>
+          </div>
+
+          <!-- Left & Right Arrows -->
+          <button class="arrow left" id="prev">&#10094;</button>
+          <button class="arrow right" id="next">&#10095;</button>
+        </div>
+      </div>
+
+      <!-- content -->
+
+      <!-- <h2
+        style="
+          text-align: center;
+          font-family: 'khmer os siemreap';
+          color: #232f3e;
+        "
+      >
+        ទំនិញលក់ដាច់ជាងគេ
+      </h2>
+      <div class="content">
+        <div class="carousel-container">
+          <button class="arrow arrow-left" onclick="scrollCarousel(-1)">
+            &#10094;
+          </button>
+          <div class="carousel" id="carousel">
+            <a href="product1.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 1"
+            /></a>
+            <a href="product2.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 2"
+            /></a>
+            <a href="product3.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 3"
+            /></a>
+            <a href="product4.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 4"
+            /></a>
+            <a href="product5.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 5"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+            <a href="product6.html" class="carousel-item"
+              ><img src="/img/electronicCover1.jpg" alt="Product 6"
+            /></a>
+          </div>
+          <button class="arrow arrow-right" onclick="scrollCarousel(1)">
+            &#10095;
+          </button>
+        </div>
+      </div> -->
+
+      <!-- other -->
+        <!-- <h2
+          style="
+            text-align: center;
+            font-family: 'khmer os siemreap';
+            color: #232f3e;
+          "
+        >
+          គ្រឿងអេឡិចត្រូនិច
+        </h2> -->
+      <!-- <h2 style="text-align: left; font-family: 'khmer os siemreap'; color: #232f3e; margin: auto; ">ទូរស័ព្ទ</h2> -->
+      <div class="box-other">
+        <div class="other">
+
+          <!-- test   -->
+
+        <div class="header">
+          <h1><span style="font-family: 'khmer os siemreap';">បច្ចេកវិទ្យា​ និង របស់ប្រេីប្រាស់ប្រចាំថ្ងៃ</span></h1>
+          <p style="font-family: 'khmer os siemreap';">
+            របកគំហេីយនៃបច្ចេកវិទ្យាថ្មីៗ និង របស់ប្រើប្រាស់ប្រចាំថ្ងៃ
+            ដែលធ្វើឱ្យជីវិតរបស់អ្នកកាន់តែងាយស្រួល
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <div class="section-title"><span style="font-family: 'khmer os siemreap';">ទូរស័ព្ទ</span></div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://i0.wp.com/thetechnologyexpress.com/wp-content/uploads/2025/07/apple-iphone-17-design-leaks.jpg?fit=850%2C500&ssl=1"
+                alt="Smartphone"
+              />
+              <div class="category">NEW</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Iphone 17 pro Max</h3>
+              <p class="product-description">
+                Latest models with high-resolution cameras and long battery
+                life.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://www.fiberborne.com/cdn/shop/articles/galaxy-s25-ultra-photo-from-technizo-concept.jpg?v=1732083808&width=1100"
+                alt="Smart Watch"
+              />
+              <div class="category">POPULAR</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Samsung S25 Ultra</h3>
+              <p class="product-description">
+                Latest models with high-resolution cameras and long battery
+                life.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Headphones"
+              />
+              <div class="category">SALE</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Headphones</h3>
+              <p class="product-description">
+                Noise-cancelling wireless headphones with premium sound quality.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Tablet"
+              />
+              <div class="category">TRENDING</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Tablets</h3>
+              <p class="product-description">
+                Powerful tablets for work and entertainment on the go.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="section-title">Gear up to get fit</div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Sportswear"
+              />
+              <div class="category">NEW</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Clothing</h3>
+              <p class="product-description">
+                High-performance sportswear for your active lifestyle.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1595079835353-3a5f6f6a1837?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Sneakers"
+              />
+              <div class="category">SALE</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Sneakers</h3>
+              <p class="product-description">
+                Comfortable and stylish sneakers for your workouts.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Fitness Equipment"
+              />
+              <div class="category">POPULAR</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Equipment</h3>
+              <p class="product-description">
+                Home gym equipment to keep you fit and healthy.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Smart Dock"
+              />
+              <div class="category">NEW</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Docks</h3>
+              <p class="product-description">
+                Charging docks for all your devices to keep them organized.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="section-title">Finds for Home</div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Kitchenware"
+              />
+              <div class="category">POPULAR</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Kitchen</h3>
+              <p class="product-description">
+                Modern kitchen gadgets to make cooking easier and fun.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Home Decor"
+              />
+              <div class="category">TRENDING</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Home Decor</h3>
+              <p class="product-description">
+                Beautiful decor items to personalize your living space.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Dining Set"
+              />
+              <div class="category">SALE</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Dining</h3>
+              <p class="product-description">
+                Elegant dining sets for family meals and entertaining guests.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1595867818082-083862f3aaf4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Smart Home"
+              />
+              <div class="category">NEW</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Smart Home</h3>
+              <p class="product-description">
+                Automate your home with these smart devices and systems.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="section-title">Deals on top categories</div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Books"
+              />
+              <div class="category">SALE</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Books</h3>
+              <p class="product-description">
+                Bestsellers and classic literature at discounted prices.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Fashion"
+              />
+              <div class="category">TRENDING</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Fashion</h3>
+              <p class="product-description">
+                Trendy clothing and accessories for every season.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Laptop"
+              />
+              <div class="category">DEAL</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">PC</h3>
+              <p class="product-description">
+                Powerful computers and laptops for work and gaming.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                alt="Beauty Products"
+              />
+              <div class="category">POPULAR</div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Beauty</h3>
+              <p class="product-description">
+                Skincare and makeup products from top brands.
+              </p>
+              <a href="#" class="buy-now">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- test -->
+
+          <!-- electronic -->
+          <!-- <table
+            border="1"
+            width="100%"
+            height="400px"
+            cellspacing="0"
+            cellpadding="10"
+            bgcolor="white"
+            bordercolor="#232f3e"
+          >
+            <tr>
+              <td>
+                <p>Iphone 16 ProMax</p>
+                <img src="electronic-image/phone1.jpg" />
+              </td>
+              <td>
+                <p>Samsung S24 Ultra</p>
+                <img src="electronic-image/phone2.jpg" />
+              </td>
+              <td>
+                <p>Xioami 15 Ultra</p>
+                <img src="electronic-image/phone3.jpg" />
+              </td>
+              <td>
+                <p>Nothing Phone 2</p>
+                <img src="electronic-image/phone4.jpg" />
+              </td>
+              <td>
+                <p>Redmagic 9 Pro</p>
+                <img src="electronic-image/phone5.jpg" />
+              </td>
+            </tr>
+            <h2
+              style="
+                text-align: left;
+                font-family: 'khmer os siemreap';
+                color: #232f3e;
+                margin: auto;
+                padding: 5px;
+              "
+            >
+              ទូរស័ព្ទ
+            </h2>
+          </table>
+          <table
+            border="1"
+            width="100%"
+            height="400px"
+            cellspacing="0"
+            cellpadding="10"
+            bgcolor="white"
+            bordercolor="#232f3e"
+          >
+            <tr>
+              <td>
+                <p>Macbook Air 13</p>
+                <img src="/electronic-image/computer1.jpg" />
+              </td>
+              <td>
+                <p>Asus Rog strix G16</p>
+                <img src="electronic-image/computer2.jpg" />
+              </td>
+              <td>
+                <p>Asus Tuf A15</p>
+                <img src="electronic-image/computer3.jpg" />
+              </td>
+              <td>
+                <p>Asus Tuf F15</p>
+                <img src="electronic-image/computer4.jpg" />
+              </td>
+              <td>
+                <p>Dell Latitude</p>
+                <img src="electronic-image/computer5.jpg" />
+              </td>
+            </tr>
+            <h2
+              style="
+                text-align: left;
+                font-family: 'khmer os siemreap';
+                color: #232f3e;
+                margin: auto;
+                padding: 5px;
+              "
+            >
+              កុំព្យូទ័រ
+            </h2>
+          </table>
+
+          <table
+            border="1"
+            width="100%"
+            height="400px"
+            cellspacing="0"
+            cellpadding="10"
+            bgcolor="white"
+            bordercolor="#232f3e"
+          >
+            <tr>
+              <td>
+                <p>Razer Kraken v3</p>
+                <img src="electronic-image/headset1.jpg" />
+              </td>
+              <td>
+                <p>Hoco W52</p>
+                <img src="electronic-image/headset2.jpg" />
+              </td>
+              <td>
+                <p>Logitic G12</p>
+                <img src="electronic-image/headset3.jpg" />
+              </td>
+              <td>
+                <p>Logitic G312</p>
+                <img src="electronic-image/headset4.jpg" />
+              </td>
+              <td>
+                <p>Logitic G311</p>
+                <img src="electronic-image/headset5.jpg" />
+              </td>
+            </tr>
+            <h2
+              style="
+                text-align: left;
+                font-family: 'khmer os siemreap';
+                color: #232f3e;
+                margin: auto;
+                padding: 5px;
+              "
+            >
+              កាស
+            </h2>
+          </table>
+
+          <table
+            border="1"
+            width="100%"
+            height="400px"
+            cellspacing="0"
+            cellpadding="10"
+            bgcolor="white"
+            bordercolor="#232f3e"
+          >
+            <tr>
+              <td>
+                <p>Apple Watch 2</p>
+                <img src="electronic-image/watch1.jpg" />
+              </td>
+              <td>
+                <p>Honor Watch</p>
+                <img src="electronic-image/watch2.jpg" />
+              </td>
+              <td>
+                <p>Huawei Watch 2</p>
+                <img src="electronic-image/watch3.jpg" />
+              </td>
+              <td>
+                <p>Geodash 2</p>
+                <img src="electronic-image/watch4.jpg" />
+              </td>
+              <td>
+                <p>Draxter Watch 1</p>
+                <img src="electronic-image/watch5.jpg" />
+              </td>
+            </tr>
+            <h2
+              style="
+                text-align: left;
+                font-family: 'khmer os siemreap';
+                color: #232f3e;
+                margin: auto;
+                padding: 5px;
+              "
+            >
+              នាឡិកា
+            </h2>
+          </table>
+
+          <table
+            border="1"
+            width="100%"
+            height="400px"
+            cellspacing="0"
+            cellpadding="10"
+            bgcolor="white"
+            bordercolor="#232f3e"
+          >
+            <tr>
+              <td>
+                <p>Nikon Cosas</p>
+                <img src="electronic-image/camera1.jpg" />
+              </td>
+              <td>
+                <p>Canon G1</p>
+                <img src="electronic-image/camera2.jpg" />
+              </td>
+              <td>
+                <p>Canon EO5</p>
+                <img src="electronic-image/camera3.jpg" />
+              </td>
+              <td>
+                <p>Canon Ultrasonic</p>
+                <img src="electronic-image/camera4.jpg" />
+              </td>
+              <td>
+                <p>Canon EOSR</p>
+                <img src="electronic-image/camera5.jpg" />
+              </td>
+            </tr>
+            <h2
+              style="
+                text-align: left;
+                font-family: 'khmer os siemreap';
+                color: #232f3e;
+                margin: auto;
+                padding: 5px;
+              "
+            >
+              កាមេរ៉ា
+            </h2>
+          </table> -->
+        </div>
+      </div>
+
+      <!-- footer -->
+      <div class="footer">
+        <!-- <div class="gotop">
+          <button class="to-top" onclick="scrollToTop()">To top</button>
+        </div>
+        <div class="marquee"></div> -->
+
+        <div
+          class="back-to-top"
+          onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        >
+          Back to top
+        </div>
+
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-column">
+              <h3>Get to Know Us</h3>
+              <ul>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About Amazon</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Amazon Devices</a></li>
+                <li><a href="#">Amazon Science</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h3>Make Money with Us</h3>
+              <ul>
+                <li><a href="#">Sell products on Amazon</a></li>
+                <li><a href="#">Sell on Amazon Business</a></li>
+                <li><a href="#">Sell apps on Amazon</a></li>
+                <li><a href="#">Become an Affiliate</a></li>
+                <li><a href="#">Advertise Your Products</a></li>
+                <li><a href="#">Sell-Publish with Us</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h3>Amazon Payment Products</h3>
+              <ul>
+                <li><a href="#">Amazon Business Card</a></li>
+                <li><a href="#">Shop with Points</a></li>
+                <li><a href="#">Reload Your Balance</a></li>
+                <li><a href="#">Amazon Currency Converter</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h3>Let Us Help You</h3>
+              <ul>
+                <li><a href="#">Amazon and COVID-19</a></li>
+                <li><a href="#">Your Account</a></li>
+                <li><a href="#">Your Orders</a></li>
+                <li><a href="#">Shipping Rates & Policies</a></li>
+                <li><a href="#">Returns & Replacements</a></li>
+                <li><a href="#">Manage Your Content and Devices Help</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- navigate to the selected page -->
+    <script>
+      document
+        .getElementById("category-select")
+        .addEventListener("change", function () {
+          const selectedValue = this.value;
+          if (selectedValue) {
+            window.location.href = selectedValue;
+          }
+        });
+    </script>
+
+    <!-- change language -->
+    <script>
+      document
+        .getElementById("language-select")
+        .addEventListener("change", function () {
+          const selectedValue = this.value;
+          if (selectedValue) {
+            window.location.href = selectedValue;
+          }
+        });
+    </script>
+
+    <!-- slider script -->
+
+    <script>
+      const slider = document.getElementById("slider");
+      const slides = slider.querySelectorAll("a"); // now selecting links, not images
+      let index = 0;
+
+      function goToSlide(i) {
+        index = (i + slides.length) % slides.length;
+        slider.scrollTo({
+          left: slider.clientWidth * index,
+          behavior: "smooth",
+        });
+      }
+
+      function nextSlide() {
+        goToSlide(index + 1);
+      }
+      function prevSlide() {
+        goToSlide(index - 1);
+      }
+
+      // Auto-scroll every 3 seconds
+      let autoScroll = setInterval(nextSlide, 3000);
+
+      // Buttons
+      document.getElementById("next").addEventListener("click", () => {
+        nextSlide();
+        resetAutoScroll();
+      });
+      document.getElementById("prev").addEventListener("click", () => {
+        prevSlide();
+        resetAutoScroll();
+      });
+
+      function resetAutoScroll() {
+        clearInterval(autoScroll);
+        autoScroll = setInterval(nextSlide, 3000);
+      }
+    </script>
+
+    <!-- product slider script -->
+    <script>
+      const productSlider = document.getElementById("productSlider");
+
+      document.getElementById("prodNext").addEventListener("click", () => {
+        productSlider.scrollBy({ left: 200, behavior: "smooth" });
+      });
+      document.getElementById("prodPrev").addEventListener("click", () => {
+        productSlider.scrollBy({ left: -200, behavior: "smooth" });
+      });
+    </script>
+
+    <!-- product slider script -->
+
+    <script>
+      const carousel = document.getElementById("carousel");
+
+      function scrollCarousel(direction) {
+        const scrollAmount = 200; // Adjust scroll step
+        carousel.scrollBy({
+          left: scrollAmount * direction,
+          behavior: "smooth",
+        });
+      }
+    </script>
+
+    <!-- to top -->
+    <script>
+      function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
